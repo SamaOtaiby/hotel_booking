@@ -1,0 +1,2 @@
+String publishedkey="pk_test_51Sn6mDRpSpPsUgrFv9ifEShETghFYMVTtiCfbMTgNK7pFV2qQnnIkbffJk35umFlEU1riWpKRcPn3MNIBJrAJtik00S8yYX4Cw";
+const String stripeSecretKey = "";
